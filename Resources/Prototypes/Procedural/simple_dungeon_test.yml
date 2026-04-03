@@ -1,0 +1,11 @@
+- type: entity
+  id: SimpleDungeonTestMarker
+  parent: BaseRoomMarker
+  name: Dungeon test interior marker
+  components:
+  - type: RoomFill
+    rotation: false
+    maxSize: 5, 5
+    roomWhitelist:
+      tags:
+      - SimpleDungeonTest
