@@ -7,7 +7,7 @@
     - SimpleDungeonTest
 
 - type: dungeonRoom
-  id: Room1
+  id: Room2
   size: 5,5
   atlas: /Maps/Dungeon/coloursatlas.yml
   offset: 6,0
@@ -15,7 +15,7 @@
     - SimpleDungeonTest
 
 - type: dungeonRoom
-  id: Room1
+  id: Room3
   size: 5,5
   atlas: /Maps/Dungeon/coloursatlas.yml
   offset: 12,0
@@ -23,7 +23,7 @@
     - SimpleDungeonTest
 
 - type: dungeonRoom
-  id: Room1
+  id: Room4
   size: 5,5
   atlas: /Maps/Dungeon/coloursatlas.yml
   offset: 0,6
@@ -31,7 +31,7 @@
     - SimpleDungeonTest
 
 - type: dungeonRoom
-  id: Room1
+  id: Room5
   size: 5,5
   atlas: /Maps/Dungeon/coloursatlas.yml
   offset: 6,6
@@ -39,7 +39,7 @@
     - SimpleDungeonTest
 
 - type: dungeonRoom
-  id: Room1
+  id: Room6
   size: 5,5
   atlas: /Maps/Dungeon/coloursatlas.yml
   offset: 12,6
