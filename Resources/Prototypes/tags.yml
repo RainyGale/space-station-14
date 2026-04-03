@@ -1292,7 +1292,7 @@
 - type: Tag
   id: SiliconEmotes # Whitelisted and blacklisted in various EmotePrototypes to create a silicon emote group.
 
-- type: tag
+- type: Tag
   id: SimpleDungeonTest # used for the simple_dungeon_test dungeon.
 
 - type: Tag
