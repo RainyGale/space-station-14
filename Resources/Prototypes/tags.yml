@@ -1292,6 +1292,9 @@
 - type: Tag
   id: SiliconEmotes # Whitelisted and blacklisted in various EmotePrototypes to create a silicon emote group.
 
+- type: tag
+  id: SimpleDungeonTest # used for the simple_dungeon_test dungeon.
+
 - type: Tag
   id: Skewer # Food sequence key
 
